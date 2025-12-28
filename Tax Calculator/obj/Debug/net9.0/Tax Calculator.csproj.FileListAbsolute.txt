@@ -1,0 +1,46 @@
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.csproj.AssemblyReference.cache
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.AssemblyInfoInputs.cache
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.AssemblyInfo.cs
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.csproj.CoreCompileInputs.cache
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Tax Calculator
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Tax Calculator.deps.json
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Tax Calculator.runtimeconfig.json
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Tax Calculator.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Tax Calculator.pdb
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Binder.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.CommandLine.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Json.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Configuration.UserSecrets.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Diagnostics.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.FileProviders.Physical.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.FileSystemGlobbing.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Hosting.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Hosting.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.Configuration.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.Console.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.Debug.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.EventLog.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Logging.EventSource.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/System.Diagnostics.EventLog.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/bin/Debug/net9.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calc.94B8AA69.Up2Date
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/refint/Tax Calculator.dll
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.pdb
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/Tax Calculator.genruntimeconfig.cache
+/Users/mirzayevmv/Desktop/my projects/Tax Calculator/obj/Debug/net9.0/ref/Tax Calculator.dll
